@@ -6,13 +6,17 @@
 
 全书约 5.5 万字，五部分 14 章。书里所有数字（43 条协作规矩、两万四千多个文件、202 个知识节点、11 个定时任务）都来自作者系统的实测，截至 2026 年 10 月。
 
+## 在线阅读
+
+**直接打开**：[https://renzy-ai.github.io/llm-wiki-book/](https://renzy-ai.github.io/llm-wiki-book/)　—— 浏览器里读全书，手机电脑都适配，不用下载。
+
 ## 下载
 
 | 格式 | 文件 | 大小 | 适合 |
 |:---|:---|:---|:---|
 | PDF | [`book.pdf`](book.pdf) | 5.2 MB | 排版阅读、打印 |
 | EPUB | [`book.epub`](book.epub) | 4.3 MB | 微信读书、Apple Books 等阅读器 |
-| 在线阅读 | [`book.html`](book.html) | 6.2 MB | 浏览器直接打开，图片已内联，单文件 |
+| 离线阅读 | [`book.html`](book.html) | 6.2 MB | 下载后浏览器打开，图片已内联，单文件 |
 | 源稿 | [`book.md`](book.md) | 194 KB | Markdown 原文，配图见 [图目录](#目录) |
 
 三种格式内容完全一致，图片全部内嵌，任选其一即可。
